@@ -1,0 +1,98 @@
+<!DOCTYPE HTML>
+<html>
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <title>Ведомость оценок</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+
+        table {
+            border-collapse: separate;
+            border-spacing: 0 3px;
+        }
+
+        th, td {
+            padding: 12px 25px;
+            text-align: center;
+            font-weight: bold;
+            color: #333;
+        }
+
+        .gray-col {
+            background-color: #ccc2b7;
+        }
+
+        .yellow-col {
+            background-color: #f3cb84;
+        }
+
+        .empty-cell {
+            background-color: transparent;
+        }
+
+        .top-round {
+            border-radius: 10px 10px 0 0;
+        }
+
+        .top-left-round {
+            border-radius: 10px 0 0 0;
+        }
+
+        .bottom-left-round {
+            border-radius: 0 0 0 10px;
+        }
+
+        .bottom-right-round {
+            border-radius: 0 0 10px 0;
+        }
+    </style>
+</head>
+<body>
+
+    <table>
+        <thead>
+            <tr>
+                <th class="empty-cell"></th>
+                <th class="yellow-col top-round">Иванов</th>
+                <th class="gray-col top-round">Петров</th>
+                <th class="yellow-col top-round">Сидоров</th>
+                <th class="gray-col top-round">Фролов</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <th class="gray-col top-left-round">Математика</th>
+                <td class="yellow-col">3</td>
+                <td class="gray-col">5</td>
+                <td class="yellow-col">5</td>
+                <td class="gray-col">3</td>
+            </tr>
+            <tr>
+                <th class="gray-col">Русский язык</th>
+                <td class="yellow-col">5</td>
+                <td class="gray-col">4</td>
+                <td class="yellow-col">4</td>
+                <td class="gray-col">3</td>
+            </tr>
+            <tr>
+                <th class="gray-col">Литература</th>
+                <td class="yellow-col">4</td>
+                <td class="gray-col">3</td>
+                <td class="yellow-col">3</td>
+                <td class="gray-col">5</td>
+            </tr>
+            <tr>
+                <th class="gray-col bottom-left-round">Окружающий мир</th>
+                <td class="yellow-col">4</td>
+                <td class="gray-col">5</td>
+                <td class="yellow-col">3</td>
+                <td class="gray-col bottom-right-round">4</td>
+            </tr>
+        </tbody>
+    </table>
+
+</body>
+</html>

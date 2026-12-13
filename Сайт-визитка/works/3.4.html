@@ -1,0 +1,102 @@
+<!DOCTYPE HTML>
+<html>
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <title>Список клиентов</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+
+        table {
+            width: 80%;
+            margin: 0;
+            border-collapse: collapse;
+            border: 2px solid #a6a6a6;
+        }
+
+        caption {
+            font-size: 24px;
+            font-weight: bold;
+            margin-bottom: 15px;
+            color: #000;
+            text-align: center;
+            width: 80%;
+        }
+
+        th {
+            background-color: #ffe6cc;
+            font-weight: bold;
+            color: #333;
+            padding: 10px 15px;
+            text-align: left;
+            border-bottom: 1px solid #dcdcdc;
+        }
+
+        td {
+            padding: 10px 15px;
+            text-align: left;
+            border-bottom: 1px solid #dcdcdc;
+        }
+
+        .row-white {
+            background-color: #F2F2F2;
+        }
+
+        .row-yellow {
+            background-color: #fdfaf2;
+        }
+
+        a {
+            color: #3b5998;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+    <table>
+        <caption>Список клиентов</caption>
+        <thead>
+            <tr>
+                <th>Имя</th>
+                <th>Фамилия</th>
+                <th>Адрес электронной почты</th>
+                <th>Ссылка</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr class="row-white">
+                <td>Иван</td>
+                <td>Иванов</td>
+                <td>ivan@example.com</td>
+                <td><a href="https://yandex.ru" target="_blank">Профиль Ивана</a></td>
+            </tr>
+            <tr class="row-yellow">
+                <td>Анна</td>
+                <td>Петрова</td>
+                <td>anna@example.com</td>
+                <td><a href="https://yandex.ru" target="_blank">Профиль Инны</a></td>
+            </tr>
+            <tr class="row-white">
+                <td>Сергей</td>
+                <td>Семенов</td>
+                <td>sergey@example.com</td>
+                <td><a href="https://yandex.ru" target="_blank">Профиль Сергея</a></td>
+            </tr>
+            <tr class="row-yellow">
+                <td>Артем</td>
+                <td>Петров</td>
+                <td>petrov@example.com</td>
+                <td><a href="https://yandex.ru" target="_blank">Профиль Артема</a></td>
+            </tr>
+        </tbody>
+    </table>
+
+</body>
+</html>
